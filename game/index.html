@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Mentari — Sun Garden</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1d3a1a; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; cursor: none; background: #e8f5e9; }
+  /* The game draws its own tool cursor on the canvas, so the system one hides. */
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Kebun Mentari: game berkebun 28 hari. Tanam benih, siram, panen, dan jual di Festival Panen."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
